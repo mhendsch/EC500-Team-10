@@ -1,0 +1,8 @@
+# Tested with Python 3.12, torch 2.14.1, mne 1.13.2, numpy 2.5.4, pandas 3.1.1 (CPU is enough; no GPU needed)
+torch>=2.4
+mne>=1.8
+numpy
+pandas
+# optional, only for --figure
+matplotlib
+pillow
